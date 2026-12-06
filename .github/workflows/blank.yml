@@ -1,0 +1,25 @@
+project:
+  name: "AI QURAN"
+  version: "1.0.0"
+  description: "An AI-powered Quran learning, translation, and tafsir assistant."
+  author: "Your Name"
+
+app_settings:
+  default_language: "bn"
+  supported_languages:
+    - "bn" # বাংলা
+    - "ar" # আরবি
+    - "en" # ইংরেজি
+  theme: "dark"
+
+ai_features:
+  enabled: true
+  tafsir_assistant: true
+  voice_recitation_check: true
+  model: "gpt-4o"
+  max_tokens: 1500
+
+api_endpoints:
+  quran_text: "https://alquran.cloud"
+  audio_recitation: "https://islamic.network"
+  
